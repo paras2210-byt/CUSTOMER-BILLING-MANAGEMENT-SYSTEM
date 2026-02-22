@@ -1,10 +1,8 @@
-# 🧾 Customer Bill Management System
+# Customer Bill Management System
 
 A console-based billing application developed in Python that allows users to generate customer bills, calculate GST, and display a formatted receipt. This project demonstrates the practical implementation of Object-Oriented Programming (OOP) concepts and basic billing logic.
 
----
-
-## 📌 Project Overview
+# Project Overview
 
 The Customer Bill Management System is designed to:
 
@@ -17,9 +15,7 @@ The Customer Bill Management System is designed to:
 
 This project is ideal for beginners and college-level coursework to understand real-world application development using Python.
 
----
-
-## 🚀 Features
+# Features of this project
 
 - Object-Oriented Programming (Class & Methods)
 - Multiple product entry
@@ -29,17 +25,13 @@ This project is ideal for beginners and college-level coursework to understand r
 - Date & Time display using `datetime`
 - Input validation for numeric values
 
----
-
-## 🛠️ Technologies Used
+# Technologies Used in this project
 
 - Python 3.x
 - Built-in `datetime` module
 - Console-based interface
-
----
-
-## ▶️ How to Run
+- 
+# How to Run this project
 
 1. Install Python (3.x)
 2. Clone this repository:
@@ -60,19 +52,13 @@ cd customer-bill-management-system
 python main.py
 ```
 
----
+# Project Structure
 
-## 📂 Project Structure
-
-```
 customer-bill-management-system/
 │── main.py
 │── README.md
 ```
-
----
-
-## 💡 Concepts Demonstrated
+# Concepts Demonstrated
 
 - Classes & Objects
 - Constructors (`__init__`)
@@ -81,18 +67,13 @@ customer-bill-management-system/
 - Exception handling
 - Basic financial calculations
 
----
-
-## 🎯 Future Improvements
+# Future Improvements
 
 - Add database support (SQLite/MySQL)
 - GUI version using Tkinter
 - PDF invoice generation
 - User authentication system
 
----
-
-## 👨‍💻 Author
-
-Your Name  Parash
+# Author
+ Parash
 Beginner Project – Python Programming with OOPS 
